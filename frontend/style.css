@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Global Font Face */
+html, body, [class*="css"], .stApp {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Reduce spacing globally */
+.block-container {
+    padding-top: 4.5rem !important;
+    padding-bottom: 1rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+    max-width: 98% !important;
+}
+
+/* Minimize gaps between vertical container items */
+div[data-testid="stVerticalBlock"] > div {
+    padding-bottom: 0.2rem !important;
+    gap: 0.3rem !important;
+}
+
+/* Sleek metric box cards styling */
+div[data-testid="stMetric"] {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 8px 14px !important;
+    border-radius: 6px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+    transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-2px) !important;
+    border-color: rgba(96, 165, 250, 0.3) !important;
+}
+
+/* Style titles and headers */
+h1 {
+    font-size: 1.7rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    color: #f8fafc !important;
+    margin-bottom: 0.4rem !important;
+}
+
+h2 {
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    color: #e2e8f0 !important;
+    margin-top: 0.4rem !important;
+    margin-bottom: 0.3rem !important;
+}
+
+h3 {
+    font-size: 1.0rem !important;
+    font-weight: 600 !important;
+    color: #cbd5e1 !important;
+    margin-top: 0.2rem !important;
+    margin-bottom: 0.2rem !important;
+}
+
+/* Modern styling for buttons */
+button[data-testid="baseButton-secondary"], 
+button[data-testid="baseButton-primary"] {
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+    font-size: 0.85rem !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+/* Primary Button Styling */
+button[data-testid="baseButton-primary"] {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    border: none !important;
+    color: #ffffff !important;
+}
+button[data-testid="baseButton-primary"]:hover {
+    background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2) !important;
+}
+
+/* Secondary Button Styling */
+button[data-testid="baseButton-secondary"]:hover {
+    border-color: #60a5fa !important;
+    color: #60a5fa !important;
+    background-color: rgba(96, 165, 250, 0.04) !important;
+}
+
+/* Text and text inputs */
+div[data-testid="stTextInput"] input {
+    border-radius: 6px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    background-color: rgba(0, 0, 0, 0.2) !important;
+    padding: 0.3rem 0.5rem !important;
+    font-size: 0.85rem !important;
+}
+
+/* Compact Tab buttons styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 6px !important;
+}
+.stTabs [data-baseweb="tab-list"] button {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    padding: 6px 14px !important;
+    border-radius: 6px !important;
+    background-color: rgba(255, 255, 255, 0.01) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    transition: all 0.2s ease !important;
+}
+.stTabs [data-baseweb="tab-list"] button[aria-selected="true"] {
+    background-color: rgba(37, 99, 235, 0.12) !important;
+    border-color: rgba(37, 99, 235, 0.3) !important;
+    color: #60a5fa !important;
+}
+
+/* Status messages / alerts */
+.stAlert {
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-size: 0.85rem !important;
+    margin-bottom: 0.2rem !important;
+}
+
+/* Select boxes and input controls */
+div[data-baseweb="select"] {
+    font-size: 0.85rem !important;
+}
+
+/* Data Editor */
+div[data-testid="stDataEditor"] {
+    font-size: 0.85rem !important;
+    border-radius: 6px !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
